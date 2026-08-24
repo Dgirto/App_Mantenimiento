@@ -1,14 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-
-    <!-- Implementar Sytles Personalizadas Act Semana 02 -->
-    <color name="purple_500">#6200EE</color>
-    <color name="teal_200">#03DAC5</color>
-
-    <!-- Opcionalmente puedes agregar más variantes Act! Semana 02-->
-    <color name="purple_700">#3700B3</color>
-    <color name="teal_700">#018786</color>
-
+    <!-- Paleta extraída de la imagen -->
+    <color name="palette_dark_teal">#0E2931</color>
+    <color name="palette_teal">#12484C</color>
+    <color name="palette_light_teal">#2B7574</color>
+    <color name="palette_red">#861211</color>
+    <color name="palette_offwhite">#E2E2E0</color>
+    <color name="white">#FFFFFF</color>
 </resources>
